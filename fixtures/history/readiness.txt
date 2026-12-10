@@ -1,0 +1,302 @@
+00:04|Maya|Pretend you've just joined the product team.
+00:12|Maya|What would you want to do before reading a feature list?
+00:24|Nora|I'd ask one question about an actual conversation.
+00:33|Nora|Seeing a useful answer tells me more than hearing the names of four providers.
+00:49|Eli|I have the help page open. Here’s the wording we are testing.
+01:02|Eli|ExtraBrain is a desktop AI assistant for live conversations and focused work.
+01:16|Eli|It runs on your Mac or Windows PC rather than joining your meeting as a bot.
+01:33|Eli|Transcribe microphone and computer audio with a local or cloud transcription provider.
+01:47|Eli|Ask typed questions, quote transcript text, and run reusable profile actions.
+01:59|Eli|Capture the active window, whole screen, or a selected region.
+02:10|Eli|Search imported TXT, Markdown, and PDF reference documents when relevant.
+02:22|Eli|Use Assistant, Coding, System Design, Behavioral, Meeting, or HR Screen profiles.
+02:34|Eli|Review saved sessions and use Pro summaries, insights, and automations where offered.
+02:47|Eli|Use free Phone Control from your iPhone or Android phone in supported builds.
+03:02|Eli|Complete setup, choose an AI provider, and ask a non-sensitive question.
+03:14|Eli|Start a live session when you want audio transcription.
+03:24|Eli|A typed question does not require you to begin recording.
+03:35|Eli|Cloud analysis can send transcripts, prompts, document excerpts, and actual screenshot images to the selected service.
+03:53|Eli|Local transcription alone does not make all analysis local.
+04:03|Eli|Read data handling before adding sensitive context.
+04:11|Jules|I'll drive the first-run experience while you describe what you expect each step to do.
+04:28|Jules|Stop me whenever a label has two plausible meanings.
+04:38|Maya|Let's leave the setup screen open until the observer can explain what changes on their own machine.
+05:04|Maya|I'm at the provider screen.
+05:10|Maya|Do I need to have a separate account ready to try the managed option?
+05:24|Nora|ExtraBrain AI is one choice.
+05:30|Nora|Someone with their own model account should also be able to recognize the path for that provider.
+05:47|Eli|I’m walking through the documented steps on the shared screen.
+05:56|Eli|Open Settings then AI Providers to manage analysis connections.
+06:05|Eli|Speech-to-text is a separate setting under Audio.
+06:12|Eli|Choose a provider option and open its setup or details page.
+06:23|Eli|Enter the required settings or follow the sign-in flow.
+06:32|Eli|Validate, re-check status, or finish local model setup.
+06:40|Eli|Assign a ready provider as primary.
+06:46|Eli|Ask a short question and test a screenshot if you use image context.
+06:59|Eli|Use an image-capable analysis model.
+07:05|Eli|A text-only endpoint is not a suitable substitute for the screenshot workflow.
+07:17|Eli|Imported document retrieval also depends on provider tool support.
+07:26|Eli|Connected providers can be reordered: the first becomes primary and the second becomes backup.
+07:39|Eli|Use the role controls or Change primary and Choose backup where shown.
+07:51|Eli|Enable Automatic failover if you want ExtraBrain to switch when the primary is unreachable or rate limited.
+08:08|Eli|Assigning a backup does not enable automatic switching when failover is off.
+08:20|Eli|A cloud backup can receive context when it is used.
+08:30|Eli|For a local-only workflow, review both provider roles and failover before sending sensitive material.
+08:44|Eli|Cloud requests can include prompts, transcripts, document excerpts, tool context, and screenshot images.
+08:57|Eli|ExtraBrain AI uses ExtraBrain's service; your own provider uses its account and billing.
+09:09|Jules|Start from the user's goal in the narration.
+09:17|Jules|They want an answer to a meeting question, and only then do we explain which provider handled it.
+09:35|Maya|I'm noting the words we use here.
+09:42|Maya|A provider choice and the option to transcribe locally shouldn't sound like one combined decision.
+10:04|Maya|For the local model example I brought a laptop with the model already downloaded.
+10:17|Maya|What should we show a person starting from scratch?
+10:25|Nora|The first run includes a download, so ready on this machine is different from ready on a new machine.
+10:42|Nora|Let's show the status before asking anything.
+10:49|Eli|Let me read the relevant passage while you follow along.
+10:58|Eli|Gemma is an advanced AI provider option that runs analysis on your Mac.
+11:10|Eli|It is available in supported direct-download builds and is absent from the Mac App Store build.
+11:24|Eli|Open Settings then AI Providers and open Gemma.
+11:31|Eli|Review the local models offered for your Mac and their download sizes.
+11:42|Eli|Choose Set up Gemma or the model's download action.
+11:50|Eli|Wait for download verification and model startup to finish.
+11:59|Eli|Use Use Gemma or the provider role control to select it for analysis.
+12:10|Eli|Run a short typed question and screenshot analysis.
+12:18|Eli|The current model manager offers smaller and recommended Gemma 4 variants.
+12:28|Eli|Use the compatibility and status shown on your Mac rather than assuming every model fits.
+12:41|Eli|Downloads require network access and disk space; local inference uses memory and compute while running.
+12:55|Eli|The model manager can download, select, cancel downloads, and delete installed variants when the runtime permits.
+13:10|Eli|Your chat history and settings are retained when switching models.
+13:19|Eli|Pair Gemma with local transcription.
+13:24|Eli|Review primary/backup roles and automatic failover, and disable analytics content uploads if you want analysis content to remain on the Mac.
+13:43|Eli|Local model selection does not itself disable telemetry or other cloud features.
+13:54|Eli|For context-capacity errors, reduce the request or session context, start a fresh session, or choose a provider with sufficient capacity.
+14:12|Eli|Retrying the same oversized request may fail again.
+14:20|Jules|I'll compare a short question about the same meeting on each configured provider.
+14:32|Jules|We're looking for an understandable setup flow, not a model ranking.
+14:42|Maya|The guide now flags the initial wait and explains how to tell when the model is ready.
+15:04|Maya|I'm testing the custom endpoint field with a documentation address.
+15:14|Maya|How do we make the example safe to paste into a guide?
+15:26|Nora|Use a clearly fictional host for the example and make it obvious that the user must substitute their own service.
+15:47|Nora|A sample address isn't an operational endpoint.
+15:54|Eli|Here is what the product guide says for this screen.
+16:04|Eli|Use a custom provider when your hosted service, gateway, or local runtime exposes the OpenAI-compatible API behavior ExtraBrain needs.
+16:23|Eli|Open Settings then AI Providers and choose Custom Provider API key.
+16:35|Eli|Enter the API key required by that service.
+16:43|Eli|Enter the exact Model Name accepted by its API.
+16:52|Eli|Validate the connection and read capability/status messages.
+16:59|Eli|Assign it as primary or backup and test text, a screenshot, and document retrieval if needed.
+17:15|Eli|Use the service's API root rather than a dashboard URL or an individual /chat/completions route.
+17:30|Eli|Some services include /v1; follow the operator's documented route and avoid duplicating it.
+17:44|Eli|Session analysis requires an image-capable model.
+17:50|Eli|A server accepting OpenAI-shaped text requests alone does not establish screenshot compatibility.
+18:02|Eli|Document search and retrieval also depend on tool calling; structured-output limitations can affect analysis steps.
+18:17|Eli|An inconclusive capability check is different from proof that every workflow works.
+18:30|Eli|Test the operations you need with non-sensitive content.
+18:38|Eli|The endpoint receives the content needed for analysis, including screenshot images, transcripts, prompts, and relevant document/tool context.
+18:55|Eli|Its operator controls access, logging, retention, and billing.
+19:03|Eli|A local URL is only local if its service actually performs the processing locally.
+19:17|Jules|The model name also comes from the user's service.
+19:26|Jules|Copying our example into the field should never be presented as a successful connection.
+19:41|Maya|I'll keep the fields together in the screenshot and remove everything else from the sample request.
+20:04|Maya|Let's have an engineer walk through the route they already know.
+20:15|Maya|What changes when they pick their existing provider account?
+20:24|Nora|The screen shows the connection state.
+20:30|Nora|First I check that the account is ready, then I ask the same simple meeting question I used earlier.
+20:48|Eli|I have the help page open. Here’s the wording we are testing.
+21:00|Eli|ExtraBrain offers OpenAI API access and a ChatGPT subscription connection using Codex.
+21:12|Eli|They use different account and billing paths.
+21:19|Eli|Open Settings then AI Providers and open OpenAI API key.
+21:29|Eli|Enter your OpenAI key in the app's credential field.
+21:38|Eli|Choose a supported primary analysis model and reasoning effort where offered.
+21:49|Eli|Validate and confirm readiness.
+21:54|Eli|Assign it as primary or backup and test a question and screenshot.
+22:06|Eli|An API key requires API access; a ChatGPT subscription is not itself an API key balance.
+22:22|Eli|Check account model access, quota, and project policy if validation fails.
+22:33|Eli|This integration is available in the direct-download app and is unavailable in the Mac App Store build.
+22:50|Eli|Open the ChatGPT/Codex subscription provider in AI Providers.
+22:58|Eli|Follow the displayed sign-in flow or re-check the existing sign-in.
+23:07|Eli|Confirm the connected account status and choose an available model.
+23:17|Eli|Review any Pro gate on model controls.
+23:24|Eli|Assign the provider role and run a test analysis.
+23:33|Eli|The app uses supported ChatGPT subscription access without an OpenAI API key.
+23:45|Eli|Model lists and account limits depend on the connected account; use the current provider page rather than an older model list.
+24:06|Eli|For API errors, verify the key, model, network, and optional endpoint settings.
+24:18|Jules|If the setup fails, the example should point back to the specific connection step instead of suggesting they re-record the meeting.
+24:38|Maya|I can demonstrate that with a saved transcript.
+24:46|Maya|The original audio capture isn't implicated in a provider sign-in problem.
+25:04|Maya|I'm reviewing the alternate provider instructions.
+25:11|Maya|Which part should stay consistent across both onboarding flows?
+25:21|Nora|The first successful action should be the same.
+25:30|Nora|Read the saved meeting question and ask for a short answer with one supporting line.
+25:47|Eli|I’m walking through the documented steps on the shared screen.
+25:58|Eli|ExtraBrain supports Anthropic API keys and a separate Claude subscription integration.
+26:10|Eli|Use the connection that matches your account.
+26:18|Eli|Open Settings then AI Providers then Anthropic API key.
+26:29|Eli|Enter your key in the app.
+26:35|Eli|Choose a supported model and validate access.
+26:43|Eli|Assign it as primary or backup.
+26:50|Eli|Test a question and screenshot analysis.
+26:57|Eli|Check the key's account, quota, model access, and network policy if validation fails.
+27:11|Eli|An external Claude subscription is not an Anthropic API balance.
+27:23|Eli|This integration requires the direct-download app; it is absent from the Mac App Store build.
+27:40|Eli|Open the Claude subscription provider.
+27:46|Eli|Follow the displayed sign-in or re-check flow.
+27:54|Eli|Confirm that the subscription connection is ready.
+28:02|Eli|Choose an available model and review any Pro gate on model controls.
+28:16|Eli|Assign its role and run a short test.
+28:25|Eli|Supported Claude subscription access does not require an Anthropic API key in ExtraBrain.
+28:39|Eli|Use the provider page's current account status and available models.
+28:51|Eli|If signed out or limited, complete the displayed recovery action before retrying.
+29:04|Jules|The route to a connected state differs, so we should use each provider's actual control names.
+29:22|Jules|Inventing one universal button label makes the guide harder to follow.
+29:34|Maya|Let's add the provider name to the caption.
+29:43|Maya|That gives support a starting point if the person shares the screenshot.
+30:04|Maya|A reviewer thought a positive credit balance meant the desktop had started listening.
+30:15|Maya|How do we untangle those two ideas?
+30:21|Nora|I can leave the microphone idle while checking the plan.
+30:30|Nora|The recording controls and the eligibility check are visible in different parts of the app.
+30:43|Eli|Let me read the relevant passage while you follow along.
+30:52|Eli|Open Settings then Plan & Billing.
+30:57|Eli|Use the purchase path for the build you installed.
+31:05|Eli|Choose a plan if you need one, or use the license entry control.
+31:16|Eli|Paste the exact key from the purchase email into the license field.
+31:27|Eli|Click Activate License and wait for validation.
+31:33|Eli|Confirm the current plan, status, and device usage shown in the app.
+31:43|Eli|If the app offers Claim free trial, eligible devices can claim 14 days of Pro without a credit card.
+32:00|Eli|Finish the trial flow in the browser, then paste the emailed license key into ExtraBrain.
+32:13|Eli|An already-used Pro device may not be eligible for another trial.
+32:23|Eli|Keep the license key private.
+32:28|Eli|Use Deactivate license when removing access from a Mac or freeing an eligible device slot.
+32:41|Eli|Choose a plan in the App Store options.
+32:48|Eli|Use Restore Purchases to recover a purchase made with the same Apple account.
+32:59|Eli|Wait for verification and use Refresh status when needed.
+33:07|Eli|The App Store build does not use the direct license-key flow.
+33:17|Eli|Pro status unlocks the app features covered by your plan.
+33:25|Eli|For ExtraBrain AI, open its provider page and re-check eligibility and credits; Pro status alone does not establish a usable managed AI balance.
+33:45|Eli|For a failed activation or restore, check network access, the purchase source, device limit, and the exact status shown.
+34:02|Jules|For the guide, show the credit screen and then return to the saved meeting.
+34:14|Jules|Nobody needs to record a second conversation to try a text question.
+34:25|Maya|I'll write that down as an onboarding observation.
+34:32|Maya|It makes the difference tangible without giving a lecture about architecture.
+34:41|Maya|We planned eight onboarding scenarios: three for provider choice, three for the first answer and two for recovery.
+35:04|Maya|I want the assistant to respond in the same language as the working team.
+35:24|Maya|Where would I expect that preference to live?
+35:35|Nora|I'd look under personalization before editing a profile prompt.
+35:47|Nora|If the answer comes back in the wrong language I'll inspect the active settings first.
+36:08|Eli|Here is what the product guide says for this screen.
+36:22|Eli|Open Settings then Personalization and use Instructions for background or response preferences that should apply across analyses and profiles.
+36:49|Eli|Enter concise, durable guidance, such as “Keep answers concise.
+37:01|Eli|Use TypeScript examples.
+37:10|Eli|State assumptions and tradeoffs.”
+37:18|Eli|Wait for Saved automatically.
+37:26|Eli|If saving fails, use Retry and confirm the status.
+37:39|Eli|Ask a test question to check the response style.
+37:51|Eli|Instructions are used in every analysis.
+38:00|Eli|Keep long resumes, project notes, and reference material in Reference Documents, which are searched when relevant instead of inserted in full every time.
+38:32|Eli|Persistent instructions can be included in requests to the selected cloud provider.
+38:49|Eli|Review data handling before adding sensitive details.
+38:58|Jules|Let's test it with the same quoted sentence twice.
+39:11|Jules|That way we can see the response language change while the evidence stays constant.
+39:30|Maya|Keep the original speaker's words intact in the history view.
+39:44|Maya|The answer preference shouldn't silently rewrite what somebody said.
+40:04|Maya|Imagine a design lead and a support lead sharing the same project notes.
+40:18|Maya|Should they prepare the exact same prompt?
+40:25|Nora|The design lead wants points of friction and the reasoning behind a choice.
+40:39|Nora|The support lead needs reproducible symptoms and steps to recover.
+40:50|Eli|I have the help page open. Here’s the wording we are testing.
+41:03|Eli|Custom profiles save guidance for a repeatable workflow.
+41:12|Eli|Creating and editing them requires Pro.
+41:18|Eli|Use Settings then Profiles after activating or restoring Pro.
+41:28|Eli|Choose Create Profile or the create control shown in the list.
+41:40|Eli|Enter a name, description, and prompt.
+41:46|Eli|Configure the offered profile behavior and chat actions.
+41:55|Eli|Keep the profile enabled and pin it when you want it active.
+42:07|Eli|Ask a test question and inspect the active profile chip.
+42:18|Eli|Use the prompt for response style, constraints, and priorities.
+42:28|Eli|For example, a code-review profile can prioritize correctness, test gaps, and concise fixes.
+42:42|Eli|Put long reference files in Reference Documents.
+42:49|Eli|Available behavior includes expanding the window when analysis starts, starting analysis after a region screenshot, and using full session context.
+43:11|Eli|Follow the plan gate on each control.
+43:18|Eli|Custom chat actions are reusable prompts available in the composer.
+43:29|Eli|Built-in actions cannot be edited.
+43:35|Eli|Auto mode chooses among system profiles; it does not automatically select custom profiles.
+43:49|Eli|Pin your custom profile for consistent use.
+43:57|Eli|Disable it to remove it from availability, or delete it when no longer needed.
+44:12|Jules|I'll use the same transcript with each profile.
+44:21|Jules|If a difference appears in the answer, we can point to the instructions that changed.
+44:37|Maya|Both examples should keep the original evidence link.
+44:45|Maya|A helpful perspective still has to be grounded in the conversation.
+45:04|Maya|Now let's explain the two ways a developer might connect.
+45:14|Maya|I saw someone turn on MCP while following the CLI guide.
+45:24|Nora|Show where the CLI access setting belongs and where an MCP connection is configured.
+45:38|Nora|One workflow working tells us little about the other.
+45:46|Eli|I’m walking through the documented steps on the shared screen.
+45:56|Eli|The direct-download Mac app can expose ExtraBrain tools to an MCP-compatible client.
+46:08|Eli|The local MCP server is unavailable in the Mac App Store build.
+46:19|Eli|Open Settings then MCP.
+46:25|Eli|Turn on the switch beside Connect AI apps (Allow paired MCP apps) and confirm the server status.
+46:41|Eli|Enter a recognizable connection name.
+46:47|Eli|Choose Create and copy config.
+46:53|Eli|Paste the one-time configuration into your MCP client's server settings.
+47:03|Eli|Connect within 15 minutes and approve the pairing request in ExtraBrain.
+47:13|Eli|Confirm the connection appears as approved.
+47:19|Eli|The configuration contains a connection credential and is revealed once.
+47:29|Eli|Keep it private and use a separate connection for each app.
+47:39|Eli|Do not paste it into support messages or public examples.
+47:49|Eli|Use the server URL supplied by the app rather than guessing a port.
+48:01|Eli|Approved apps can use the full exposed MCP interface for session reads and non-secret writes or supported controls, without per-operation ExtraBrain confirmations.
+48:23|Eli|This can include reading context, updating exposed settings, profile/document operations, and controlling supported app actions.
+48:37|Eli|Review the tools shown by your client before approving.
+48:46|Eli|API keys, billing/licensing, analytics identity, and MCP security settings are excluded from exposed access.
+48:59|Eli|This is broader than read-only help; a client can cause changes through supported tools.
+49:13|Jules|I'm asking the observer to identify which tool they're using before touching another switch.
+49:26|Jules|That single question would have saved us several minutes yesterday.
+49:36|Maya|Keep this example in the help link.
+49:43|Maya|It is much clearer when someone sees both control names next to their intended workflows.
+50:04|Maya|We're almost done.
+50:10|Maya|What is the smallest automation a new user can understand without reading the entire settings page?
+50:24|Nora|A follow-up suggestion after an answer is a good example.
+50:34|Nora|They can see which event occurred and what the assistant offered next.
+50:45|Eli|Let me read the relevant passage while you follow along.
+50:54|Eli|Open Settings then Session Automation to configure behavior before, during, and after a session.
+51:07|Eli|Enable Apply privacy settings and use Configure to choose the protections to apply.
+51:19|Eli|Optional click-through can make mouse clicks pass to the app underneath; learn your recovery shortcuts first.
+51:34|Eli|You can also set the main window's background opacity at session start.
+51:45|Eli|Saving an opacity value while its action is off does not enable the action.
+51:58|Eli|Automatically analyze new detected topics starts analysis for eligible new topic detections.
+52:10|Eli|Automatically analyze new detected questions starts answers for eligible question detections.
+52:20|Eli|Automatically suggest follow-ups generates suggestions after answers and uses additional AI tokens.
+52:31|Eli|Automatic topic and question analysis requires Pro.
+52:37|Eli|Quick Settings exposes the question option as Answer automatically.
+52:46|Eli|Detection and provider readiness still affect when an answer can run.
+52:56|Eli|Enable Generate session summary to request a recap with key points, decisions, and follow-ups, subject to the available plan controls.
+53:15|Eli|You can also set background opacity after the session ends.
+53:24|Eli|Check Session History for the generated recap and any error.
+53:33|Eli|Turning on an automation does not confirm that it has run successfully.
+53:44|Eli|You can generate or regenerate summaries manually.
+53:51|Eli|Use a short test session, confirm the start behavior, speak a question, and end the session.
+54:06|Eli|Automatic AI requests use the selected provider and its tokens or credits.
+54:17|Jules|Turn it on for this practice run, then go back to the conversation.
+54:29|Jules|The settings screen alone doesn't demonstrate the benefit.
+54:37|Maya|The observer picked a suggested question and compared the answer with the transcript.
+54:49|Maya|That gives us a clear endpoint for the walkthrough.
+55:04|Maya|How should someone tell us that the walkthrough didn't work on their machine?
+55:20|Nora|I'd want the feature, the screen where they stopped and the symptom in their own words.
+55:39|Nora|A star rating on its own won't tell us which label was confusing.
+55:55|Eli|Here is what the product guide says for this screen.
+56:07|Eli|Open Settings then Feedback to send a product suggestion or bug report.
+56:22|Eli|The Feedback page also links to the ExtraBrain community on Discord.
+56:36|Eli|Describe what you were doing and the steps to reproduce the problem.
+56:50|Eli|State what you expected and what actually happened.
+57:00|Eli|Include app version, macOS version, installation source, AI provider, and transcription mode when relevant.
+57:17|Eli|Add an optional email if you want a reply.
+57:28|Eli|Submit and check the success or error status.
+57:38|Eli|Do not include API keys, license keys, pairing codes, or connection credentials.
+57:52|Eli|Use a non-sensitive example when describing transcript or screenshot issues.
+58:05|Eli|Use the response toolbar's feedback controls where available to rate an answer.
+58:19|Eli|For an issue that needs investigation, include reproduction details in the Feedback form as well.
+58:38|Eli|You can also open the ExtraBrain Discord from the website help navigation.
+58:52|Eli|Review Troubleshooting for common recovery steps.
+59:00|Jules|I'll show the feedback field with a harmless example about the provider picker.
+59:15|Jules|We can explain it without sending a support message during the rehearsal.
+59:30|Maya|For the handoff, keep the three improvements we actually observed: explain provider choice, show readiness, and finish with a useful meeting question.

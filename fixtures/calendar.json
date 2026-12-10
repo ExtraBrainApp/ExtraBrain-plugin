@@ -1,0 +1,23 @@
+[
+  {
+    "eventId": "3aac0547-0619-4096-82cf-4994ceeb09f7",
+    "occurrenceId": "20509264-af4c-457a-a780-db7966060d46",
+    "title": "ExtraBrain AI feature review",
+    "purpose": "Review provider onboarding feedback before the next walkthrough.",
+    "calendar": "Synthetic calendar"
+  },
+  {
+    "eventId": "3aac0547-0619-4096-82cf-4994ceeb09f7",
+    "occurrenceId": "4440ed79-e4b6-461d-9af7-1540a68aea6a",
+    "title": "ExtraBrain AI feature review",
+    "purpose": "Decide whether live research is ready for the first release.",
+    "calendar": "Synthetic calendar"
+  },
+  {
+    "eventId": "3aac0547-0619-4096-82cf-4994ceeb09f7",
+    "occurrenceId": "ef0ee158-079d-4fd1-b966-04a8a238b20d",
+    "title": "ExtraBrain AI feature review",
+    "purpose": "Decide whether live research is ready for the first release.",
+    "calendar": "Synthetic calendar"
+  }
+]

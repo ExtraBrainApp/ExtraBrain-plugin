@@ -1,0 +1,41 @@
+{
+  "name": "extrabrain-meetings",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.13"
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "test": "node --test test/*.test.mjs",
+    "start": "node src/server.mjs",
+    "demo": "node scripts/demo.mjs",
+    "package": "node scripts/package.mjs",
+    "test:http": "node test/http-check.mjs",
+    "test:sidebar": "node scripts/sidebar-check.mjs"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/ext-apps": "1.7.5",
+    "@modelcontextprotocol/sdk": "1.30.0",
+    "@radix-ui/react-slot": "^1.5.3",
+    "@radix-ui/react-tabs": "1.2.4",
+    "class-variance-authority": "^0.7.1",
+    "clsx": "^2.1.1",
+    "ipaddr.js": "^2.3.0",
+    "lucide-react": "^1.89.0",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "recharts": "^3.11.3",
+    "standardwebhooks": "^1.0.0",
+    "tailwind-merge": "^3.7.3",
+    "zod": "^4.2.0"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.56.0",
+    "@tailwindcss/postcss": "^4.3.5",
+    "esbuild": "^0.27.0",
+    "postcss": "^8.5.34",
+    "tailwindcss": "^4.3.5"
+  }
+}

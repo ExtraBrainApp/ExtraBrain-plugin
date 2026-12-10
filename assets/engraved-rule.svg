@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 48" fill="none" stroke="currentColor">
+  <defs>
+    <ellipse id="loop" rx="26" ry="10" vector-effect="non-scaling-stroke" stroke-width=".65"/>
+  </defs>
+  <g transform="translate(80 24) scale(2.8 .86)">
+    <use href="#loop" transform="rotate(0)"/>
+    <use href="#loop" transform="rotate(12)"/>
+    <use href="#loop" transform="rotate(24)"/>
+    <use href="#loop" transform="rotate(36)"/>
+    <use href="#loop" transform="rotate(48)"/>
+    <use href="#loop" transform="rotate(60)"/>
+    <use href="#loop" transform="rotate(72)"/>
+    <use href="#loop" transform="rotate(84)"/>
+    <use href="#loop" transform="rotate(96)"/>
+    <use href="#loop" transform="rotate(108)"/>
+    <use href="#loop" transform="rotate(120)"/>
+    <use href="#loop" transform="rotate(132)"/>
+    <use href="#loop" transform="rotate(144)"/>
+    <use href="#loop" transform="rotate(156)"/>
+    <use href="#loop" transform="rotate(168)"/>
+  </g>
+</svg>

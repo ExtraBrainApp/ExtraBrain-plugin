@@ -1,0 +1,215 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>ExtraBrain</title>
+    <style>
+      /*STYLES*/
+    </style>
+  </head>
+  <body data-view="dashboard">
+    <main id="dashboard">
+      <header>
+        <a
+          id="brand-home"
+          class="brand"
+          href="#dashboard"
+          aria-label="ExtraBrain dashboard"
+        >
+          <img class="brand-icon" alt="" src="__MARK__" />
+          <span class="wordmark">__WORDMARK__</span>
+        </a>
+        <nav class="views" aria-label="Meeting controls">
+          <button id="show-dashboard" aria-pressed="true">Dashboard</button>
+          <button id="show-history" aria-pressed="false" disabled>
+            Session history <span class="history-new" id="history-new" aria-hidden="true" hidden></span>
+          </button>
+          <button id="show-research" aria-pressed="false" disabled>Meeting research</button>
+          <button
+            id="check"
+            aria-label="Check latest meeting"
+            title="Check latest meeting"
+            disabled
+          >
+            __REFRESH_ICON__ <span>Refresh</span>
+          </button>
+        </nav>
+      </header>
+      <h1 class="page-heading" id="view-title">Dashboard</h1>
+      <section class="cosmo-game" aria-label="Explore ExtraBrain with Cosmo">
+        <div class="cosmo-player">
+          <img src="__COSMO__" alt="" width="50" height="54" />
+          <div><strong>Cosmo</strong><small class="cosmo-instruction">Choose a dot to explore</small></div>
+        </div>
+        <div class="cosmo-track">
+          <svg class="cosmo-wave" viewBox="0 0 500 54" preserveAspectRatio="none" aria-hidden="true">
+            <path d="M0 35 Q25 35 50 27 T150 21 T250 31 T350 23 T450 28 T500 25" vector-effect="non-scaling-stroke" />
+          </svg>
+        </div>
+        <div class="cosmo-score">
+          <output aria-live="polite"></output>
+          <button type="button" class="cosmo-replay" aria-label="Restart Cosmo guide" title="Restart guide" hidden>
+            __REFRESH_ICON__
+          </button>
+        </div>
+        <div class="cosmo-mission" id="cosmo-mission" hidden>
+          <div><strong></strong><p></p></div>
+          <button type="button" class="cosmo-start"></button>
+          <button type="button" class="cosmo-close" aria-label="Close challenge">__QUICK_CLOSE__</button>
+        </div>
+      </section>
+      <div id="library" hidden>
+        <div id="library-notice" role="status"></div>
+        <div
+          id="history-skeleton"
+          class="history-layout"
+          aria-hidden="true"
+          hidden
+        >
+          <div class="history-rail skeleton list-skeleton"><i></i><i></i><i></i></div>
+          <div class="history-detail skeleton card-skeleton"><i></i><i></i><i></i><i></i></div>
+        </div>
+        <div class="history-layout" id="history-content">
+          <div class="history-rail">
+            <label class="session-search">
+              __SESSION_SEARCH_ICON__
+              <input type="search" id="session-search" aria-label="Search sessions" placeholder="Search sessions" autocomplete="off" />
+            </label>
+            <nav aria-label="Shared sessions" id="session-list"></nav>
+          </div>
+          <section
+            class="history-detail"
+            id="session-detail"
+            aria-label="Selected session"
+          >
+            <button class="history-back" id="history-back" type="button">__QUICK_PREV__ All sessions</button>
+            <div id="session-document"></div>
+          </section>
+        </div>
+      </div>
+      <section id="meeting-research" aria-labelledby="view-title" hidden>
+        <div id="shared-research"></div>
+        <p id="research-state" role="status">Checking research status…</p>
+        <article id="research-result" aria-labelledby="research-question" hidden>
+          <h2 id="research-question"></h2>
+          <p id="research-answer"></p>
+          <div class="research-sources">
+            <h3>Sources</h3>
+            <ul id="research-sources"></ul>
+          </div>
+          <time id="research-checked" hidden></time>
+        </article>
+        <p id="research-error" role="status" hidden>Couldn’t refresh research. Try Refresh again.</p>
+      </section>
+      <div class="metarow" id="status-line" hidden>
+        <p id="status" class="status" role="status"></p>
+      </div>
+      <section id="latest-session-recap" aria-labelledby="latest-recap-title" aria-live="polite" hidden></section>
+      <div id="dashboard-overview" aria-busy="true">
+        <section class="dashboard-totals" aria-labelledby="activity-heading">
+          <h2 id="activity-heading"><span class="guide-text">Meeting outcomes</span></h2>
+          <div class="metric-options" role="group" aria-label="Activity metric">
+            <button type="button" data-metric="0" aria-pressed="true" disabled><span>Decisions</span><strong class="loading-field">&nbsp;</strong></button>
+            <button type="button" data-metric="1" aria-pressed="false" disabled><span>Open questions</span><strong class="loading-field">&nbsp;</strong></button>
+            <button type="button" data-metric="2" aria-pressed="false" disabled><span>Follow-ups</span><strong class="loading-field">&nbsp;</strong></button>
+          </div>
+          <div id="daily-activity" aria-label="Daily activity" role="group" class="activity-loading">
+            <svg class="activity-trace" viewBox="0 0 700 100" preserveAspectRatio="none" aria-hidden="true">
+              <defs><linearGradient id="signal-fill" x2="0" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="currentColor" stop-opacity=".23"/><stop offset="1" stop-color="currentColor" stop-opacity="0"/></linearGradient></defs>
+              <polygon fill="url(#signal-fill)"></polygon>
+              <polyline fill="none" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round" vector-effect="non-scaling-stroke"></polyline>
+            </svg>
+            <div id="activity-points"></div>
+          </div>
+          <div class="activity-dates"><small id="activity-start">&nbsp;</small><output id="activity-value"></output><small id="activity-end"></small></div>
+          <div id="activity-outcomes" aria-label="Meeting outcomes for selected day">
+            <div class="loading-outcomes" aria-hidden="true">
+              <span class="loading-field">&nbsp;</span>
+              <span class="loading-field">&nbsp;</span>
+            </div>
+          </div>
+        </section>
+        <section class="recent-sessions" aria-labelledby="recent-heading">
+          <h2 id="recent-heading">Recent sessions</h2>
+          <template id="recent-row">
+            <button type="button" class="recent-session">
+              <time class="session-date"><small></small><b></b></time>
+              <span class="session-caption"><strong></strong><small></small></span>
+              <span class="session-arrow" aria-hidden="true">↗</span>
+            </button>
+          </template>
+          <div id="recent-rows"></div>
+        </section>
+      </div>
+      <section id="calendar-agenda" class="calendar-agenda" aria-labelledby="calendar-heading" hidden>
+        <h2 id="calendar-heading">Upcoming meetings</h2>
+        <div id="calendar-occurrences"></div>
+      </section>
+      <dialog id="calendar-preview" class="calendar-preview" aria-labelledby="calendar-preview-title">
+        <header><h2 id="calendar-preview-title"></h2><button id="calendar-preview-close" type="button" aria-label="Close preview">__QUICK_CLOSE__</button></header>
+        <div id="calendar-preview-content"></div>
+      </dialog>
+      <div class="grid" id="follow-up" aria-busy="true">
+        <section id="recap" aria-label="Recap">
+          <div class="skeleton brief-loading" aria-hidden="true">
+            <div class="sectionhead"><span class="side">Recap</span></div>
+            <h2 class="meeting loading-field">&nbsp;</h2>
+            <p class="lead loading-field">&nbsp;</p>
+            <figure class="timeline"><figcaption>Decision timeline</figcaption><div class="loading-field">&nbsp;</div></figure>
+            <div class="scope"><b>Approved</b><span class="loading-field">&nbsp;</span></div>
+            <div class="question"><span class="eyebrow">Open question</span><strong class="loading-field">&nbsp;</strong></div>
+            <p class="eyebrow evidenceHead">Evidence</p>
+          </div>
+        </section>
+        <section id="next" aria-label="Next meeting">
+          <div class="skeleton brief-loading" aria-hidden="true">
+            <div class="sectionhead"><span class="side">Next meeting</span></div>
+            <h2 class="meeting loading-field">&nbsp;</h2>
+            <small class="loading-field">&nbsp;</small>
+            <div class="rule"></div>
+            <p class="lead loading-field">&nbsp;</p>
+            <div class="scope"><b>Approved</b><span class="loading-field">&nbsp;</span></div>
+            <p class="eyebrow refhead">Sources</p>
+            <div class="links loading-field">&nbsp;</div>
+          </div>
+        </section>
+      </div>
+    </main>
+    <dialog id="quick-start" aria-labelledby="quick-start-title">
+      <header class="quick-start-heading">
+        <img src="__MARK__" alt="" width="23" height="23" />
+        <h2 id="quick-start-title" tabindex="-1" autofocus>Quick start</h2>
+        <button type="button" id="quick-start-close" aria-label="Close quick start">__QUICK_CLOSE__</button>
+      </header>
+      <div class="quick-start-picker">
+        <span>Recent sessions</span>
+        <div id="quick-start-pages" hidden>
+          <button type="button" id="quick-start-prev" aria-label="Previous session">__QUICK_PREV__</button>
+          <span id="quick-start-position"></span>
+          <button type="button" id="quick-start-next" aria-label="Next session">__QUICK_NEXT__</button>
+        </div>
+      </div>
+      <section id="quick-start-preview" aria-live="polite" aria-busy="true">
+        <div id="quick-start-skeleton" class="skeleton" aria-hidden="true"><i></i><i></i></div>
+        <h3 id="quick-start-session"><span id="quick-start-session-title" class="guide-text"></span></h3>
+        <p id="quick-start-meta"></p>
+        <div id="quick-start-evidence" hidden>
+          <small id="quick-start-evidence-label"></small>
+          <p id="quick-start-fact"></p>
+        </div>
+      </section>
+      <div class="quick-start-actions">
+        <button type="button" id="quick-start-history" disabled><span>Open session</span> __QUICK_OPEN__</button>
+        <button type="button" id="quick-start-dashboard">Dashboard</button>
+      </div>
+    </dialog>
+    <template id="remove-question-icon">__REMOVE_QUESTION_ICON__</template>
+    <script id="workshop-images" type="application/json">
+      __WORKSHOP_IMAGES__
+    </script>
+    <script>
+      /*BUNDLE*/
+    </script>
+  </body>
+</html>

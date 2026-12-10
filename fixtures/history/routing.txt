@@ -1,0 +1,285 @@
+00:04|Maya|I've recorded a short design discussion twice.
+00:12|Maya|Let's see whether a first-time user understands which part ran on the Mac.
+00:27|Nora|Listen to the phrase speaker labels in the first clip.
+00:38|Nora|Both recordings have the words, but the handoff between speakers is easy to miss.
+00:54|Eli|I have the help page open. Here’s the wording we are testing.
+01:07|Eli|Open Settings then Audio to choose speech-to-text.
+01:15|Eli|This setting is separate from the AI provider that answers questions.
+01:28|Eli|Allow the local model download and preparation to finish.
+01:38|Eli|Parakeet uses local storage and compute.
+01:45|Eli|Check the ready status before starting an important session.
+01:55|Eli|Choose Apple Speech, select a language, and use Check or Install when the language asset needs attention.
+02:14|Eli|Wait until the asset is installed.
+02:21|Eli|Availability depends on the system and language; an unsupported language or unavailable provider needs a different selection.
+02:40|Eli|The interface language in Settings then Interface does not select the Apple Speech transcription language.
+02:57|Eli|Enter and validate your Deepgram API key in onboarding or Audio settings.
+03:11|Eli|Deepgram sends audio to its cloud service and uses your Deepgram account's billing and limits.
+03:28|Eli|Grant macOS permissions, choose the microphone, and test microphone speech and computer audio separately.
+03:43|Eli|Apply provider/device changes before a new session; restart when requested.
+03:55|Eli|Local transcription keeps speech-to-text local, but cloud AI can still receive transcript text.
+04:09|Jules|I'll take the local recording first and then choose the cloud path independently.
+04:24|Jules|A transcript preference shouldn't decide which assistant answers my next question.
+04:37|Maya|Read the test sentence once at normal speed.
+04:46|Maya|We want the two passes to use the same words.
+05:04|Maya|Here's the USB headset case.
+05:10|Maya|I disconnected the headset halfway through the playback and the meter went quiet.
+05:25|Nora|Which meter?
+05:31|Nora|If the system audio still moves, we should narrow the failure to the microphone input before repeating the whole setup.
+05:53|Eli|I’m walking through the documented steps on the shared screen.
+06:03|Eli|Open Settings then Audio to configure capture and transcription.
+06:13|Eli|The analysis model is selected separately in AI Providers.
+06:23|Eli|Compare transcription providers for setup and data flow.
+06:32|Eli|Apple Speech has its own language and asset status; changing the interface language does not change the speech language.
+06:52|Eli|Open Show advanced audio controls to inspect:
+07:00|Eli|Reduce speaker audio picked up by the mic to limit duplicate speaker audio in microphone transcription.
+07:17|Eli|Use stronger speaker-audio reduction for more aggressive suppression.
+07:26|Eli|It may reduce your voice when people speak at the same time.
+07:39|Eli|Automatic microphone gain control to balance microphone volume.
+07:47|Eli|Leave it off if your voice fades while computer audio plays.
+07:59|Eli|Follow the displayed restart requirement for echo-reduction changes.
+08:08|Eli|Device and provider changes should be tested in a new session.
+08:20|Eli|Grant macOS permissions.
+08:26|Eli|Select the intended microphone and provider.
+08:33|Eli|Start a short session and test your speech.
+08:41|Eli|Play computer audio and verify it separately.
+08:49|Eli|Inspect warnings such as unavailable device, mic stopped, or system audio stopped.
+09:02|Eli|If the selected device disappears, ExtraBrain can fall back to the default.
+09:15|Jules|It was the microphone meter.
+09:21|Jules|I selected the built-in input and repeated the sentence while the other participant kept speaking.
+09:38|Maya|Let's record what the user could observe.
+09:45|Maya|Device changes and transcription quality are separate items on the checklist.
+10:04|Maya|What happens for someone who declines a permission during the first run and then changes their mind?
+10:23|Nora|I reopened the relevant macOS settings and used the app name to find the permission.
+10:40|Nora|The confusing part was figuring out which capability was missing.
+10:52|Eli|Let me read the relevant passage while you follow along.
+11:03|Eli|ExtraBrain requests macOS access for the capture features you use.
+11:15|Eli|Enabling an in-app setting does not grant the matching macOS permission.
+11:27|Eli|Use the permission card or open System Settings then Privacy & Security.
+11:41|Eli|Find the relevant permission category.
+11:48|Eli|Names vary by macOS version.
+11:55|Eli|Enable the installed ExtraBrain app.
+12:01|Eli|Development and App Store builds can have separate entries.
+12:12|Eli|Relaunch when macOS or ExtraBrain requests it.
+12:20|Eli|Return to ExtraBrain and confirm the status changes before testing capture again.
+12:33|Eli|If permission was revoked while the app was running, follow the displayed recovery banner.
+12:49|Eli|Recheck the selected microphone and computer audio source in Audio.
+13:01|Eli|A local transcription model or an Apple Speech language asset may also need to finish installing.
+13:19|Eli|Screen capture protection helps keep the overlay out of captures by other apps.
+13:34|Eli|It does not grant ExtraBrain permission to capture your screen.
+13:45|Eli|Test protection with the meeting or capture app you actually use; some apps may still include the overlay.
+14:06|Jules|In the test log, describe the symptom before listing the recovery steps.
+14:19|Jules|Somebody with quiet audio won't usually search for a permission name.
+14:32|Maya|I've marked the screenshot of the meter as the first diagnostic.
+14:44|Maya|It helps the next reviewer distinguish silence from a slow transcript.
+15:04|Maya|We're going to pause after the first speaker changes topic.
+15:14|Maya|Tell me the first moment at which you'd trust the answer.
+15:26|Nora|I can see part of the sentence, but the last word changes its meaning.
+15:40|Nora|Wait until the speaker finishes the thought before we ask for a summary.
+15:54|Eli|Here is what the product guide says for this screen.
+16:04|Eli|Use a live session when you want ExtraBrain to transcribe microphone or computer audio.
+16:19|Eli|You can also ask typed questions without starting a recording.
+16:29|Eli|Confirm your transcription provider and audio sources and AI provider are ready.
+16:41|Eli|Allow requested permissions and wait for startup.
+16:49|Eli|Speak or play computer audio and confirm transcript entries appear.
+16:59|Eli|Use Screenshot or a region capture when the screen matters.
+17:09|Eli|Click Ask, analyze a detected question, or type a request.
+17:20|Eli|Use the cancel control if you need to stop an answer in progress.
+17:33|Eli|Click End Session when recording should stop.
+17:40|Eli|After ending a session, the completed context remains available for review.
+17:52|Eli|Use New for a fresh view, then Start Session when you want new live audio.
+18:07|Eli|Starting a new view does not delete saved history.
+18:17|Eli|Wait for session transitions, model loading, or provider checks.
+18:26|Eli|Read the visible status or permission warning.
+18:33|Eli|An AI request needs usable provider access; a screenshot needs screen permission.
+18:46|Eli|Troubleshooting covers recovery.
+18:52|Eli|Open Session History for saved entries, analyses, summaries, and insights.
+19:02|Eli|Configure Session Automation for recurring start, analysis, and end actions.
+19:12|Jules|I asked once while the sentence was incomplete and once after the pause.
+19:26|Jules|The later answer includes the exception about a local model download.
+19:37|Maya|Keep the two examples side by side in the review notes.
+19:49|Maya|The difference explains why the session timeline matters.
+20:04|Maya|I'm reading the same sentence with a false start.
+20:16|Maya|Can cleanup make it easier to scan without changing what was decided?
+20:31|Nora|The important word in my example is might.
+20:42|Nora|Removing hesitation is fine, but changing might to will would turn a suggestion into a promise.
+21:03|Eli|I have the help page open. Here’s the wording we are testing.
+21:18|Eli|Open Settings then Audio then Transcript Cleanup to control filler removal before transcript cards and analysis input.
+21:40|Eli|Remove filler words before transcript cards and analysis enables cleanup.
+21:53|Eli|Additional Filler Words accepts comma-separated terms.
+22:01|Eli|The defaults preview shows the built-in removal list.
+22:12|Eli|Cleanup is enabled by default.
+22:19|Eli|Filler-only snippets can be skipped, and inline fillers such as “uh” or “um” can be stripped.
+22:40|Eli|Saved transcript entries reflect this processed text.
+22:49|Eli|Only add terms that are consistently noise in your sessions.
+23:02|Eli|Removing a technical term, a meaningful qualifier, or a participant's name can change the meaning of a transcript.
+23:26|Eli|Disable cleanup when you need a less filtered transcript and compare a short test recording.
+23:45|Eli|Cleanup is separate from Voice Trigger, which removes matched spoken control phrases after triggering analysis.
+24:05|Jules|Select the phrase in history and ask what it means in context.
+24:21|Jules|I want to know whether a reviewer can reconstruct the uncertainty.
+24:35|Maya|That line belongs in our regression script.
+24:44|Maya|Write down the original wording before changing the cleanup setting.
+25:04|Maya|Watch this section with the assistant open.
+25:12|Maya|There are two questions close together and only the second is addressed to the group.
+25:28|Nora|The first is rhetorical.
+25:35|Nora|The second asks who checks the transcript after an input switch.
+25:47|Nora|A generic summary of both doesn't tell the reviewer where to act.
+26:01|Eli|I’m walking through the documented steps on the shared screen.
+26:12|Eli|During transcription, ExtraBrain identifies notable topics and questions.
+26:21|Eli|Detection cards help you focus an analysis on a conversation event.
+26:33|Eli|Start a live session and confirm transcription is arriving.
+26:43|Eli|Review the detected topic or question text.
+26:51|Eli|Use Analyze on the relevant card, or the shortcut for the latest topic/question.
+27:05|Eli|Check that the answer addresses the actual request.
+27:14|Eli|Quote or type a correction if the transcript missed a detail.
+27:26|Eli|Detection is an estimate rather than a complete record of every question.
+27:39|Eli|Current transcript content and your explicit request matter; a detector label may lag behind a topic change.
+27:58|Eli|Greetings and quoted story fragments are not necessarily questions to answer.
+28:10|Eli|Pro users can enable automatic topic and question analysis in Settings then Session Automation.
+28:26|Eli|Answer automatically in Quick Settings controls automatic question answers.
+28:36|Eli|Provider readiness, recording state, and new eligible context still affect whether analysis starts.
+28:50|Eli|Automatic requests use tokens or credits and can send context to the selected cloud provider.
+29:07|Eli|Chat and quoted selections
+29:14|Jules|Click the timestamp of the second question.
+29:21|Jules|Now I can hear why the next speaker starts talking about the device selector.
+29:37|Maya|Let's retain that distinction in the notes.
+29:45|Maya|We are testing whether the cue helps someone follow a conversation.
+30:04|Maya|I'll run the keyboard pass while you watch the transcript.
+30:16|Maya|I want to open the composer without losing the current selection.
+30:30|Nora|The focus ring starts on the right control.
+30:39|Nora|After I choose the quote, I can type the question without reaching for the mouse.
+30:57|Eli|Let me read the relevant passage while you follow along.
+31:10|Eli|Open Settings then Shortcuts to inspect current bindings.
+31:19|Eli|The table lists Mac defaults; your saved bindings can differ.
+31:32|Eli|⌘ is Command, ⌥ is Option, and ⇧ is Shift.
+31:44|Eli|Click a shortcut input and press a combination.
+31:53|Eli|Press Enter to save a valid binding or Esc to cancel.
+32:07|Eli|Resolve any conflict shown by the app.
+32:15|Eli|Use Reset shortcut for one action or Reset All to Defaults for all bindings.
+32:32|Eli|Turning off Show keyboard shortcut hints hides the labels without disabling the shortcuts.
+32:48|Eli|In the chat composer, ordinary Enter sends and Shift+Enter adds a line; an open action menu can intercept Enter.
+33:11|Eli|Learn window visibility and click-through recovery before hiding the icon or enabling click-through.
+33:27|Eli|The New view control after a completed session is distinct from the Start / End Session shortcut.
+33:48|Jules|Try it once more with a different application focused.
+33:59|Jules|A shortcut conflict would feel like the assistant ignored the request.
+34:12|Maya|This time the other application caught the key.
+34:22|Maya|I'll put the shortcut editor in the recovery instructions.
+34:33|Nora|The capture rehearsal has sixteen planned checks: four input cases, three permission cases, six transcript cases and three control cases.
+35:04|Maya|Switch to the light window for a moment.
+35:12|Maya|Can we still follow the speaker and timestamp against the bright background?
+35:25|Nora|The labels are legible but I lost track of the selected row when the window shrank.
+35:42|Nora|Keeping the timestamp beside the utterance fixes that for me.
+35:53|Eli|Here is what the product guide says for this screen.
+36:03|Eli|Open Settings then Interface to configure readability and overlay interaction.
+36:14|Eli|Choose Light, Dark, or System appearance, then adjust the palette, text size, background opacity, and code-block appearance where offered.
+36:34|Eli|The display language changes the interface; it does not select a transcription language or AI model.
+36:51|Eli|Background opacity changes the main window's backdrop while text and controls stay readable.
+37:05|Eli|It does not provide screen capture protection.
+37:12|Eli|Expand window when analysis starts controls the default expansion behavior.
+37:23|Eli|Only show the latest analysis result keeps the answer view focused on the newest result.
+37:39|Eli|Profile-specific behavior is configured in Profiles.
+37:45|Eli|Click-through, hover activation, and hover delay are under Settings then Privacy then Overlay Interaction.
+38:00|Eli|Read Privacy controls and inspect the recovery shortcuts before enabling click-through.
+38:12|Eli|Open Quick Settings from the main window for Theme, Text size, Opacity, privacy switches, screenshot-before-analysis, and Answer automatically.
+38:31|Eli|Automatic answers require Pro.
+38:37|Eli|Use full settings to configure the related details.
+38:46|Eli|For a live call, test text size and contrast over the apps you use.
+39:01|Eli|Check Privacy separately for capture protection, app icon visibility, and analytics uploads.
+39:13|Jules|In dark mode the activity column is visible too.
+39:23|Jules|A border around the whole plot would point to the wrong interval.
+39:36|Maya|I'll log the feedback using the exact control name.
+39:45|Maya|That makes it possible to verify in the next UI review.
+40:04|Maya|For the next pass I want to control the desktop from the phone without touching the presentation window.
+40:22|Nora|I'm looking at the same session on the desktop.
+40:31|Nora|If I trigger an action from the phone, the reviewer should still be able to see its result here.
+40:50|Eli|I have the help page open. Here’s the wording we are testing.
+41:02|Eli|The ExtraBrain phone controller puts the desktop app’s controls on your iPhone or Android phone.
+41:17|Eli|Start a session, ask a question, or capture desktop context while keeping the answer visible on your computer.
+41:34|Eli|Available for iOS and Android.
+41:40|Eli|Install ExtraBrain on macOS or Windows and open it.
+41:49|Eli|iPhone: install ExtraBrain Controller from the App Store.
+41:57|Eli|Android: install ExtraBrain Mobile from Google Play.
+42:04|Eli|Keep your computer awake, with both devices connected to the internet.
+42:15|Eli|Phone Control does not require an ExtraBrain account or Pro subscription.
+42:26|Eli|Your selected AI and transcription providers still apply when you request analysis.
+42:38|Eli|The phone is a companion controller; the computer handles transcription, capture, and answers.
+42:51|Eli|On the computer, open Settings then System then Remote and enable Enable phone controller.
+43:05|Eli|Choose Pair a phone to display a temporary pairing constellation.
+43:15|Eli|Open the ExtraBrain controller on your iPhone or Android phone and tap Scan constellation.
+43:29|Eli|Allow camera access when asked.
+43:35|Eli|Point the phone at your computer’s code before the countdown expires.
+43:45|Eli|Check the phone name in the request on your computer and choose Approve.
+43:58|Eli|Confirm the connected status and open the controller.
+44:06|Eli|Only scan your own computer’s code and approve a phone you recognize.
+44:18|Jules|Use one short question and leave the answer on screen.
+44:28|Jules|That demonstrates the remote action without suggesting the phone records a different meeting.
+44:41|Maya|The presenter now has both hands free.
+44:48|Maya|The desktop transcript remains our source for the review.
+45:04|Maya|I temporarily disconnected the controller.
+45:10|Maya|What would tell someone that the meeting itself was still running?
+45:21|Nora|The desktop audio meter and the new transcript entries continued.
+45:31|Nora|The failure was in the remote control connection, not the underlying recording.
+45:43|Eli|I’m walking through the documented steps on the shared screen.
+45:53|Eli|Start with the latest ExtraBrain desktop app and the controller for your phone: ExtraBrain Controller for iPhone or ExtraBrain Mobile for Android.
+46:15|Eli|These steps cover both iOS and Android.
+46:22|Eli|Open Settings then System then Remote.
+46:28|Eli|If Remote is missing, update ExtraBrain using the download page.
+46:38|Eli|Phone Control requires a build configured for the connection service.
+46:48|Eli|Keep the computer awake and ExtraBrain open.
+46:55|Eli|Open Scan constellation inside the ExtraBrain controller app, rather than the phone’s general camera app.
+47:10|Eli|If asked, tap Allow camera.
+47:16|Eli|If permission was previously blocked, use Open Settings, then enable camera access for the controller:
+47:32|Eli|iPhone: in iOS Settings, open Privacy & Security then Camera and enable ExtraBrain Controller.
+47:46|Eli|Android: in Settings, open Apps then ExtraBrain Mobile then Permissions then Camera and allow camera access.
+48:02|Eli|Labels can vary by device.
+48:08|Eli|Return to the app and scan again.
+48:15|Eli|Camera access is optional for pairing and taking photo attachments; you can try the sample session without it.
+48:33|Eli|Generate a new code on the computer if its countdown has expired.
+48:45|Eli|Keep the full code in view, then check the computer for the approval request.
+48:59|Eli|Scanning alone does not authorize the phone.
+49:06|Eli|If scanning still fails, close the scanner, update both apps, and try again with a fresh code.
+49:23|Jules|I'm rechecking the connection from the phone now.
+49:31|Jules|Let's avoid starting another session while this one is still active.
+49:42|Maya|The same selected session is visible again.
+49:49|Maya|Write down that recovery as a continuity check.
+50:04|Maya|Try the voice prompt during a pause in the playback.
+50:17|Maya|I want to hear whether we accidentally capture an ordinary word as a command.
+50:35|Nora|I used a deliberate trigger, then repeated the test with the trigger turned off.
+50:53|Nora|In the second pass the words appeared as ordinary transcript text.
+51:07|Eli|Let me read the relevant passage while you follow along.
+51:19|Eli|Open Settings then Audio then Voice Trigger to enable spoken analysis commands during live transcription.
+51:39|Eli|Enable the voice trigger control.
+51:46|Eli|Keep at least one active phrase.
+51:54|Eli|Add a custom phrase or use a suggestion.
+52:04|Eli|Start a short live session with microphone transcription working.
+52:16|Eli|Say the phrase and confirm analysis starts.
+52:25|Eli|A phrase can appear anywhere in the current microphone transcript, including across live transcript updates.
+52:44|Eli|Common single words are more likely to trigger accidentally; choose a distinctive short phrase.
+53:02|Eli|Trigger detection operates while session recording is active.
+53:12|Eli|It is not an always-listening wake-word feature when recording is stopped.
+53:26|Eli|Provider and permission readiness still apply to the resulting analysis.
+53:39|Eli|Matched control phrases are removed from transcript history and excluded from analysis input after they trigger.
+53:59|Eli|This does not remove unrelated speech or retract prior cloud requests.
+54:13|Jules|That makes the comparison fair.
+54:21|Jules|Identical input in both passes shows what the setting changed.
+54:34|Maya|The example is ready for the guide.
+54:43|Maya|Keep the captured utterance and the assistant action in different columns.
+55:04|Maya|Let's finish the capture review with an image of the input settings.
+55:21|Maya|Which items would you keep in the published guide?
+55:33|Nora|Only the control we just used and enough window context to locate it.
+55:51|Nora|A full desktop view would bury the setting in unrelated detail.
+56:06|Eli|Here is what the product guide says for this screen.
+56:20|Eli|Open Settings then Screenshot for capture preferences.
+56:30|Eli|Quick Settings exposes the same Take screenshot before analysis preference.
+56:44|Eli|Turn it off when a fresh image should not be included with your requests.
+57:03|Eli|Use Capture Region Screenshot or its shortcut.
+57:13|Eli|Region capture is supported in both Mac builds.
+57:24|Eli|Start analysis after region screenshot is a profile behavior, configured in Profiles.
+57:41|Eli|Grant Screen Recording permission, capture a non-sensitive example, and confirm the image entry appears.
+58:00|Eli|Check the active app and scope when the wrong content is captured.
+58:17|Eli|Recording audio is not the permission that authorizes screen capture.
+58:31|Eli|Images and extracted context can be sent to the selected cloud provider.
+58:48|Eli|Read screen context and data handling.
+58:56|Jules|I'll attach the product screen to the meeting materials.
+59:08|Jules|The activity bins and the speaker handoff notes belong with the audio test results.
+59:28|Maya|We covered input selection, permission recovery and returning to the same transcript.
+59:45|Maya|That's enough for the recording team to repeat tomorrow.

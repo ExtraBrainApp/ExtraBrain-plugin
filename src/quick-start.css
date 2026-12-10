@@ -1,0 +1,91 @@
+#quick-start {
+  width: min(388px, calc(100% - 32px));
+  max-height: calc(100dvh - 32px);
+  margin: auto;
+  padding: 20px;
+  border: 1px solid transparent;
+  border-radius: var(--radius-panel);
+  background: var(--card);
+  color: var(--ink);
+  box-shadow: 0 20px 70px rgba(0, 0, 0, 0.24);
+  font-family: var(--sans);
+  overflow-y: auto;
+}
+#quick-start::backdrop {
+  background: light-dark(rgba(22, 28, 42, 0.28), rgba(4, 8, 14, 0.6));
+}
+.quick-start-heading, .quick-start-actions, .quick-start-picker, #quick-start-pages {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+#quick-start-title {
+  margin: 0;
+  font: 600 14px/1.3 var(--sans);
+  letter-spacing: -0.02em;
+}
+#quick-start-title:focus {
+  outline: 0;
+}
+#quick-start button { border-radius: var(--radius-control); }
+#quick-start-close, #quick-start-pages button {
+  display: inline-grid;
+  place-items: center;
+  width: 28px;
+  height: 28px;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: var(--sub);
+}
+#quick-start-close { margin-left: auto; }
+#quick-start-close:hover, #quick-start-pages button:hover:enabled,
+#quick-start-dashboard:hover { background: var(--field); }
+.quick-start-picker {
+  justify-content: space-between;
+  margin-top: 15px;
+  font-size: 12px;
+  color: var(--sub);
+}
+#quick-start-pages { gap: 2px; font-variant-numeric: tabular-nums; }
+#quick-start-session {
+  margin: 4px 0;
+  font: 600 21px/1.2 var(--sans);
+  letter-spacing: -0.035em;
+  overflow-wrap: anywhere;
+}
+#quick-start-meta, #quick-start-evidence-label {
+  margin: 0;
+  color: var(--sub);
+  font: 450 12px/1.5 var(--sans);
+}
+#quick-start-evidence {
+  margin-top: 15px;
+  padding: 0 0 0 10px;
+  border-left: 2px solid var(--accent);
+}
+#quick-start-evidence-label { color: var(--accent); font-weight: 550; }
+#quick-start-fact {
+  margin: 2px 0 0;
+  font: 450 13px/1.45 var(--sans);
+}
+#quick-start-skeleton { gap: 6px; padding-block: 8px; }
+.quick-start-actions { margin-top: 18px; }
+#quick-start-history, #quick-start-dashboard {
+  height: 34px;
+  padding: 0 12px;
+  border: 0;
+  font: 550 13px/1 var(--sans);
+}
+#quick-start-history {
+  color: var(--card);
+  background: var(--accent);
+}
+#quick-start-history:hover:enabled { filter: brightness(1.08); }
+#quick-start-dashboard {
+  color: var(--sub);
+  background: transparent;
+}
+@media (max-width: 440px) {
+  #quick-start { padding: 16px; }
+}

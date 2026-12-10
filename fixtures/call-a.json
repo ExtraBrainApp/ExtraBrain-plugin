@@ -1,0 +1,14 @@
+{
+  "sessionId": "6fe6bc9d-94de-4c76-bfde-26a3a362d7b3",
+  "title": "ExtraBrain AI release review",
+  "quote": "Could live research join the first release? We still need a product decision before we promise it.",
+  "decision": "The release walkthrough covers session review and follow-up preparation in ExtraBrain.",
+  "question": "Should live research be included in the first release?",
+  "summary": "The team approved a walkthrough of session review and follow-up preparation. Live research remains a proposal. The next review will decide whether to include it in the first release.",
+  "milestones": [
+    { "seconds": 573, "label": "Keep the full setup steps in Help", "quote": "Keep the full setup route available in help." },
+    { "seconds": 2073, "label": "Use a cropped product screenshot", "quote": "Use a cropped product screenshot here." },
+    { "seconds": 2376, "label": "Show the source quote before submitting", "quote": "Show the single quote before submitting." },
+    { "seconds": 2724, "label": "Carry scope and the open question forward", "quote": "Carry the approved scope and the open research question.", "kind": "Follow-up" }
+  ]
+}

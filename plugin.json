@@ -1,0 +1,25 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "extrabrain-meetings",
+  "version": "0.1.0",
+  "description": "Browse shared meeting sessions, review facts and materials, and prepare follow-up briefs.",
+  "author": { "name": "ExtraBrain" },
+  "extensions": {
+    "com.openai": {
+      "onboardingSkill": "./skills/extrabrain-quick-start/SKILL.md",
+      "interface": {
+        "displayName": "ExtraBrain",
+        "shortDescription": "Browse sessions and prepare for your next meeting",
+        "longDescription": "Review recent meetings and explore their summaries, transcripts, facts, and shared materials. Carry decisions and open questions into the next meeting with links to their sources.",
+        "developerName": "ExtraBrain",
+        "category": "Productivity",
+        "capabilities": ["Interactive"],
+        "defaultPrompt": "Open my meeting dashboard.",
+        "logo": "./assets/logo.png",
+        "composerIcon": "./assets/logo.png",
+        "logoDark": "./assets/logo.png",
+        "composerIconDark": "./assets/logo.png"
+      }
+    }
+  }
+}

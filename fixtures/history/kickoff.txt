@@ -1,0 +1,288 @@
+00:05|Maya|The release walkthrough covers session review and follow-up preparation in ExtraBrain.
+00:32|Nora|Could live research join the first release? We still need a product decision before we promise it.
+00:43|Maya|Before we record the walkthrough, what can we actually promise about the new experience?
+00:54|Nora|The demo opens on an existing conversation.
+01:00|Nora|I want someone to ask a useful question in the first minute without spending that minute looking for a provider key.
+01:16|Eli|I have the help page open. Here’s the wording we are testing.
+01:26|Eli|ExtraBrain AI is managed by ExtraBrain and needs no separate model-provider account or API key.
+01:38|Eli|Open Settings then AI Providers then ExtraBrain AI or select it during onboarding.
+01:48|Eli|Activate or restore Pro Monthly, Pro Yearly, a Job Search Pass, or a Pro trial in Plan & Billing.
+02:03|Eli|Open ExtraBrain AI and choose Re-check status.
+02:08|Eli|Wait for plan eligibility and credit balance to load.
+02:16|Eli|When access is ready and credits are positive, assign it as primary or backup.
+02:27|Eli|Run a short test question.
+02:31|Eli|Pro Monthly, Pro Yearly, and the Job Search Pass include 1,000 credits each month, and the 14-day Pro trial includes 500 credits.
+02:49|Eli|Lifetime unlocks Pro features but does not include ExtraBrain AI credits, so the app shows ExtraBrain AI as not included with that plan.
+03:07|Eli|Unused credits do not roll over, and credits cannot be bought separately.
+03:17|Eli|See Billing And Pro Plan for every plan.
+03:23|Eli|Reasoning effort controls how much reasoning the service uses before responding.
+03:32|Eli|Higher effort may use more credits.
+03:36|Eli|The balance is a credit allowance, not a fixed number of questions.
+03:46|Eli|When selected, ExtraBrain AI sends prompts, included conversation context, and attached images to ExtraBrain for processing.
+03:58|Eli|Disabling analytics uploads does not stop requests you send through this provider.
+04:08|Eli|Your own OpenAI, Anthropic, Deepgram, or other account remains separately billed when you select it.
+04:20|Jules|Watch my cursor here.
+04:25|Jules|This is the managed option in Settings.
+04:30|Jules|A ready provider and a recording are two independent things.
+04:38|Maya|I'm editing the opening slide while you talk.
+04:44|Maya|The first use case is asking what the team decided and seeing which words support it.
+05:04|Maya|Here's a clean onboarding run.
+05:10|Maya|Tell me where you'd stop to explain a choice to a colleague.
+05:23|Nora|At the provider chooser I expected to paste a key.
+05:33|Nora|When I selected ExtraBrain AI the next step was an eligibility check instead.
+05:47|Eli|I’m walking through the documented steps on the shared screen.
+05:57|Eli|Complete onboarding before relying on ExtraBrain in a live conversation.
+06:08|Eli|Follow the onboarding permission cards for microphone, screen recording, and computer audio. macOS can require a relaunch after screen access changes.
+06:30|Eli|Permission recovery steps explain where to check.
+06:37|Eli|Local (NVIDIA Parakeet) runs speech-to-text on the Mac without an API key.
+06:50|Eli|Allow its model setup to finish.
+06:56|Eli|On-device (Apple Speech) uses Apple Speech on compatible macOS 26+ systems.
+07:07|Eli|Choose a language and install its language asset if requested.
+07:18|Eli|Cloud (Deepgram) sends audio to Deepgram using your Deepgram API key.
+07:29|Eli|Use built-in ExtraBrain AI or connect your preferred provider, then validate the connection.
+07:43|Eli|ExtraBrain AI uses credits included with eligible plans.
+07:51|Eli|For advanced local processing, configure Gemma in Settings after onboarding on a supported Mac.
+08:06|Eli|The direct-download app supports local Gemma and external subscription integrations.
+08:17|Eli|Those options are unavailable in the Mac App Store build.
+08:27|Eli|Ask a typed question to test AI access.
+08:35|Eli|Click Start Session and say a short sentence.
+08:44|Eli|Confirm transcription appears and test the computer audio you intend to use.
+08:56|Eli|Capture a screenshot, then click Ask.
+09:03|Eli|End the session and open Settings then Session History.
+09:12|Jules|Let's put that interaction on screen.
+09:18|Jules|Reading it aloud without showing the status made it sound like another signup form.
+09:33|Maya|Keep the full setup route available in help.
+09:41|Maya|For the product review I'll use the saved settings and start with a real question.
+10:04|Maya|I'm asking for a release note from the selected call.
+10:14|Maya|The broad version folded the proposed research preview into the approved list.
+10:25|Nora|Try narrowing the prompt to the two sentences about launch scope.
+10:36|Nora|Can we distinguish the decision from the idea using the speaker's own words?
+10:48|Eli|Let me read the relevant passage while you follow along.
+10:58|Eli|The chat composer lets you type requests without starting microphone recording.
+11:09|Eli|Connect a ready AI provider first.
+11:15|Eli|Expand the main window if needed and show the composer.
+11:24|Eli|Type a specific question or instruction.
+11:30|Eli|Press Enter to send; use Shift+Enter for a new line.
+11:40|Eli|Wait for the answer before sending another request.
+11:47|Eli|Use Toggle Chat Composer in Shortcuts if the composer is hidden.
+11:58|Eli|An open action menu can use Enter or Tab to run the selected action instead of submitting ordinary text.
+12:16|Eli|Chat uses the available session context.
+12:22|Eli|To focus on an exact passage, select transcript text and use the quote action.
+12:36|Eli|Quoting reopens a hidden composer and attaches the selection to your request.
+12:47|Eli|Check the selected session before asking about earlier content.
+12:56|Eli|A fresh view and a completed session have different available context; starting audio is not required just to type a question.
+13:16|Eli|Open the composer action menu to use prompts associated with the current profile.
+13:29|Eli|Manage available actions in Settings then Profiles.
+13:36|Eli|Built-in actions cannot be edited; custom actions are managed where the profile UI permits them.
+13:50|Eli|Profile actions are prompts used inside ExtraBrain.
+13:57|Eli|To use ExtraBrain from Claude Code or Codex, set up Agent Skills, which connect your agent through the CLI.
+14:15|Jules|There's the difference.
+14:21|Jules|A question about putting research in the release was treated like a decision until we attached the passage.
+14:39|Maya|Use this pair in the rehearsal.
+14:44|Maya|The audience can judge the answer without knowing anything about our internal roadmap.
+15:04|Maya|I've opened the notes we gave the assistant before this call.
+15:14|Maya|Which document should go into the next design review?
+15:22|Nora|Take the short launch decision.
+15:28|Nora|The full planning notebook mixes tested features, mockups and side conversations.
+15:38|Eli|Here is what the product guide says for this screen.
+15:47|Eli|Open Settings then Personalization then Reference Documents to add material ExtraBrain can search across profiles.
+16:01|Eli|Click Add documents or drop files into the upload area.
+16:11|Eli|Choose a destination group, or use Ungrouped.
+16:17|Eli|Select TXT, Markdown, or PDF files up to 10 MB per file.
+16:28|Eli|Wait for checking, extraction, and indexing to finish.
+16:36|Eli|Confirm the document is Ready and Use in analysis is enabled.
+16:46|Eli|Ask a specific question about the imported material.
+16:53|Eli|Audio files are not accepted here.
+16:59|Eli|Live audio transcription is a separate feature.
+17:05|Eli|Password-protected PDFs and files with no extractable text cannot be indexed; provide a readable text version.
+17:20|Eli|Use search and filters to find ready, excluded, or failed documents.
+17:30|Eli|Document details show the extracted preview, original file information, and index diagnostics.
+17:41|Eli|The document menu offers rename, replace, reindex, retry, reveal in the file manager, enable/disable, and removal.
+17:56|Eli|An unsuccessful replacement can leave the previous indexed version in use; read the displayed status before assuming the new file is available.
+18:16|Eli|Groups organize related files.
+18:22|Eli|Deleting a group removes its imported files from ExtraBrain after confirmation; your original source files stay unchanged.
+18:38|Eli|Enabled documents are stored and indexed locally.
+18:44|Eli|ExtraBrain searches relevant passages rather than attaching every file in full to every analysis.
+18:57|Jules|I'd put a date and the owner in its first paragraph.
+19:07|Jules|If someone updates the decision on Friday, both versions should still make sense when quoted.
+19:21|Maya|Read it back from the prepared brief.
+19:27|Maya|If it sounds like every prototype ships, we've chosen the wrong extract.
+19:39|Jules|Our sixty-minute agenda sets aside ten minutes for setup, twenty for session review, fifteen for evidence and fifteen for preparation.
+20:04|Maya|The first answer is useful, but what would make a good second question in front of the audience?
+20:25|Nora|Ask what remains undecided.
+20:32|Nora|That should surface the research request instead of producing a second recap in slightly different words.
+20:51|Eli|I have the help page open. Here’s the wording we are testing.
+21:05|Eli|After an answer finishes, request suggested follow-ups or type your own question to refine it.
+21:22|Eli|Click Suggest follow-ups, then open Follow-ups and select a suggestion when ready.
+21:36|Eli|Suggestions are not always generated automatically.
+21:43|Eli|Enable Automatically suggest follow-ups in Session Automation if you want them after each answer; this uses additional AI tokens.
+22:05|Eli|Follow-up questions use the source answer and available session context.
+22:17|Eli|The latest available suggestions can have keyboard shortcuts.
+22:26|Eli|Use the chat composer for requests such as:
+22:36|Eli|“Which edge cases does this solution miss?”
+22:44|Eli|“Compare the two designs using the latency requirement we discussed.”
+22:56|Eli|“Turn the decisions into action items.”
+23:03|Eli|Quote a transcript passage when you want to make the focus explicit.
+23:17|Eli|Check the selected session before submitting.
+23:24|Eli|Use the answer toolbar's copy and feedback controls where available.
+23:35|Eli|A selected feedback state stays visible.
+23:42|Eli|Feedback does not replace a support report when you need help reproducing an issue; use Send Feedback.
+24:02|Jules|I'm copying the original question into the next brief.
+24:13|Jules|The exact wording matters because one design review cannot grant release approval by implication.
+24:29|Maya|That gives the next team something actionable to resolve.
+24:39|Maya|I'll keep the screenshot on the question while you explain how to open the evidence.
+25:04|Maya|I'm toggling the automatic suggestions in this disposable profile.
+25:36|Maya|Does that change which research features are approved?
+26:04|Nora|No.
+26:25|Nora|Those settings affect which assistance runs during a session.
+26:57|Nora|A roadmap decision still needs the product owner's approval.
+27:29|Jules|We should show the saved preference separately from the proposed opt-in.
+28:08|Jules|A reviewer could reasonably think the two switches are the same feature.
+28:50|Maya|I wrote a note for the release checklist.
+29:18|Maya|Use different labels for automatic follow-up suggestions and live web research.
+30:04|Maya|Let's check the slide that explains what goes into a request.
+30:16|Maya|Is the screenshot part of every answer we generate?
+30:26|Nora|I just asked about a selected transcript line with no image attached.
+30:39|Nora|The answer cited the text, so the image is unnecessary for that example.
+30:53|Eli|Let me read the relevant passage while you follow along.
+31:04|Eli|Capture screen context when the question involves code, a diagram, slide, terminal, or browser page.
+31:21|Eli|The analysis provider may receive the actual screenshot image, as well as extracted context.
+31:36|Eli|Grant screen recording permission.
+31:43|Eli|Put the relevant content on screen and choose the capture action.
+31:55|Eli|Confirm the screenshot entry appears in the current session context.
+32:06|Eli|Click Ask or type a question describing what to examine.
+32:17|Eli|A region capture can start analysis immediately when the active profile's behavior enables it.
+32:32|Eli|Otherwise, capture and analysis are separate actions.
+32:40|Eli|ExtraBrain can search screenshot evidence within the selected session.
+32:50|Eli|Ask a specific question such as “Compare this error with the screenshot from earlier in this session.” Search is session-scoped; it does not mean every past screenshot is attached to each request or that another session is automatically available.
+33:33|Eli|Delete an accidental screenshot from its entry controls.
+33:41|Eli|Review the image before using cloud analysis.
+33:49|Eli|Deleting local history does not retract content already sent to a cloud provider or analytics service.
+34:07|Jules|Now I'm opening the capture that shows the settings screen.
+34:17|Jules|It belongs in the materials view where the presenter decides whether to use it.
+34:33|Maya|Use a cropped product screenshot here.
+34:39|Maya|The audience needs to see the control we are discussing and the state next to it.
+35:04|Maya|Which sentence can the presenter say about privacy without making a promise that depends on the provider?
+35:23|Nora|Let's point at the provider choice first.
+35:31|Nora|Keeping meeting history on the device is a different decision from sending a request for analysis.
+35:49|Eli|Here is what the product guide says for this screen.
+36:00|Eli|Open Settings then Privacy for overlay protection, app presence, click-through interaction, and analytics sharing.
+36:15|Eli|Quick Settings also exposes privacy controls.
+36:22|Eli|Test capture protection with your meeting or recording app; do not assume it guarantees invisibility.
+36:39|Eli|Use Settings then Privacy then Overlay Interaction for click-through, hover activation, and hover delay.
+36:54|Eli|Click-through passes mouse clicks to the app underneath; it does not hide the window or change provider data flow.
+37:15|Eli|If you cannot interact with the overlay, use your configured Toggle Click-Through shortcut.
+37:30|Eli|If the window is hidden, use Toggle Window Visibility.
+37:40|Eli|Inspect the current bindings in Shortcuts rather than assuming a default is still assigned.
+37:56|Eli|Review the primary and backup AI providers, transcription choice, screenshot-before-analysis setting, and analytics preference.
+38:11|Eli|Disable analytics sharing if you do not want future AI-content telemetry uploads.
+38:25|Eli|Cloud requests still send the context needed for the provider you use.
+38:38|Eli|Session Automation can apply privacy settings at session start.
+38:48|Eli|Check those actions if a setting seems to change when you begin recording.
+39:02|Eli|Read data handling for each data path.
+39:10|Jules|I'll ask the reviewer to name the exact information attached to this example.
+39:25|Jules|If they can't tell, the walkthrough needs a clearer pause.
+39:36|Maya|Show the single quote before submitting.
+39:43|Maya|That makes the choice concrete for someone who has never used our app.
+40:04|Maya|Suppose an engineer opens Codex after this meeting.
+40:12|Maya|How do they get back to the same decision?
+40:21|Nora|The session picker is more useful here than saying latest meeting.
+40:32|Nora|Yesterday's audio review and today's launch review have overlapping vocabulary.
+40:42|Eli|I have the help page open. Here’s the wording we are testing.
+40:54|Eli|ExtraBrain Skills teach your AI agent when and how to use ExtraBrain.
+41:06|Eli|The ExtraBrain CLI connects the agent to the desktop app, so you can work with saved session context from Claude Code or Codex.
+41:29|Eli|Open Settings then Agent Skills in ExtraBrain.
+41:36|Eli|Check the Node.js (npx), ExtraBrain CLI, and Skills installation status.
+41:46|Eli|Use the available Install or Update controls.
+41:53|Eli|Store builds show manual installation instructions for Terminal or PowerShell; follow the commands displayed by your app.
+42:10|Eli|Choose your coding agents when the skills installer asks.
+42:19|Eli|Enable CLI access and keep ExtraBrain open.
+42:26|Eli|Use Check again to confirm setup.
+42:32|Eli|CLI access has its own control; enabling an MCP connection is a separate workflow.
+42:46|Eli|Your agent uses its own provider account and permissions.
+42:55|Eli|Paste this into your agent:
+43:01|Eli|You can also ask it to find relevant saved conversations.
+43:11|Eli|Review the result against the session, especially owners, dates, and commitments.
+43:22|Eli|The CLI guide covers checking capabilities, importing reference documents, searching sessions, and exporting session data.
+43:37|Eli|Supported operations depend on your installed app and CLI versions.
+43:47|Eli|Session context read by an external agent can be sent to that agent’s AI provider.
+44:02|Eli|Review its permissions and data settings alongside ExtraBrain data handling.
+44:12|Jules|I selected the launch review by title and compared the timestamp in the saved note.
+44:27|Jules|Both point back to the same exchange.
+44:34|Maya|Let's use that when the story moves from desktop to ChatGPT.
+44:45|Maya|We can show continuity without reading a long block of generated prose.
+45:04|Maya|For the next call, what context should follow us across and what is just a presenter's preference?
+45:24|Nora|Carry the approved scope and the open research question.
+45:34|Nora|The meeting profile chooses how the assistant responds once the session starts.
+45:48|Eli|I’m walking through the documented steps on the shared screen.
+45:59|Eli|Profiles control the guidance ExtraBrain uses for an answer.
+46:10|Eli|Open Settings then Profiles, or use the active profile chip in the main window.
+46:26|Eli|Auto switches among enabled system profiles as the conversation changes.
+46:37|Eli|Pinned keeps your chosen system or custom profile active until you change it.
+46:52|Eli|Custom profiles are selected explicitly rather than chosen by Auto.
+47:04|Eli|Use the profile chip to inspect or change the current selection.
+47:17|Eli|Disable system profiles you do not want included in automatic selection.
+47:29|Eli|Open a profile to inspect its guidance and available controls.
+47:41|Eli|Profile Behavior can include expanding the window when analysis starts, starting analysis after a region screenshot, and using full session context.
+48:05|Eli|Some controls require Pro.
+48:12|Eli|Profile chat actions provide reusable prompts in the chat composer.
+48:24|Eli|Built-in actions cannot be edited; use custom actions where the UI offers them.
+48:39|Eli|Custom profiles require Pro.
+48:45|Eli|For instructions that should apply across profiles, use Personalization.
+48:56|Eli|A profile changes guidance; it does not grant provider access or macOS permissions.
+49:11|Jules|I would leave the audio setup out of this brief.
+49:22|Jules|It was a test environment choice, not a release requirement.
+49:34|Maya|The preview now fits on one screen.
+49:42|Maya|I can read the decision, the question and the evidence before choosing Prepare.
+50:04|Maya|Can somebody replay the release review from the saved history without knowing the order of our demo clicks?
+50:22|Nora|I found the meeting by its title and checked its duration.
+50:33|Nora|Its facts have timestamps, and the chart leads back to the same five-minute section.
+50:46|Eli|Let me read the relevant passage while you follow along.
+50:56|Eli|The ExtraBrain CLI connects your terminal, scripts, and AI agents to the desktop app.
+51:10|Eli|It can also be used by scripts and AI assistants.
+51:20|Eli|Keep ExtraBrain open while using it.
+51:26|Eli|Open Settings then Agent Skills and enable CLI access.
+51:35|Eli|CLI access is separate from MCP connections.
+51:42|Eli|See Agent Skills for installation from the app and agent setup.
+51:53|Eli|Follow the current official CLI installation instructions, then open a new Terminal window and run:
+52:07|Eli|The capabilities result tells you what the installed app exposes.
+52:17|Eli|If pairing is required, use the CLI's pairing flow and approve the request in ExtraBrain.
+52:32|Eli|An unsupported capability needs a compatible app/CLI version; do not assume every command works with an older release.
+52:50|Eli|Use paths on the same Mac where the CLI and app run:
+53:02|Eli|TXT, Markdown, and PDF files are supported, up to 10 MB each.
+53:13|Eli|Imports accept up to 20 files at a time.
+53:22|Eli|Inspect per-file results and the returned batch status; a partly successful import is not a complete import.
+53:39|Eli|Use the returned resume ID to resume an interrupted import.
+53:49|Eli|Imported files appear under Personalization then Reference Documents.
+53:57|Eli|They are not audio uploads.
+54:03|Eli|Relevant excerpts can still be sent to the selected AI provider during later analysis.
+54:17|Jules|I'm checking the last review note against the transcript.
+54:25|Jules|There's no owner or date attached to the research approval yet.
+54:36|Maya|Good.
+54:42|Maya|An empty assignment is more honest than assigning it to whoever asked about the feature.
+55:04|Maya|To close, what do we want the next conversation to settle?
+55:15|Nora|Whether live research should enter the first release.
+55:24|Nora|Session review and follow-up preparation already have the green light for this walkthrough.
+55:37|Eli|Here is what the product guide says for this screen.
+55:47|Eli|Open Settings then Session History to find saved conversations and their associated context.
+56:01|Eli|Search the list and sort Recent or Oldest.
+56:09|Eli|Open a session to inspect its available Summary, Analyses, Entries, and Facts.
+56:21|Eli|Screenshot entries, timestamps, and counts help you locate the right context.
+56:33|Eli|Use rename controls where offered to make sessions easier to find.
+56:44|Eli|Use Generate summary for a recap or Regenerate to refresh an existing summary.
+56:57|Eli|The regenerate button stays disabled while generation runs.
+57:06|Eli|You can enable a session-end summary in Session Automation.
+57:15|Eli|Full recaps and related features can require Pro.
+57:23|Eli|Read the current plan gate.
+57:29|Eli|A summary error does not mean the stored transcript or screenshots were deleted.
+57:43|Eli|Summary requests use the selected AI provider, which can receive saved session context and images needed for the request.
+58:02|Eli|You can also use Agent Skills to review saved sessions with your coding agent.
+58:17|Eli|End the active session if it is the one you want to delete.
+58:30|Eli|Find it in Session History.
+58:37|Eli|Choose delete and review the confirmation.
+58:43|Eli|Confirm permanent deletion.
+58:49|Eli|Deletion removes that local session and its associated analyses, entries, screenshots, and facts.
+59:02|Jules|I'll bring the feature boundary and the question to that review.
+59:14|Jules|If the decision changes, we should be able to point to a new meeting where somebody made it.
+59:32|Maya|The recording can end here.
+59:38|Maya|The final screen should show the source, the selected session and a clear next step for the presenter.

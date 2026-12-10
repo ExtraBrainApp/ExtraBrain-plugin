@@ -1,0 +1,18 @@
+@layer theme, utilities;
+@import "tailwindcss/theme.css" layer(theme);
+@import "tailwindcss/utilities.css" layer(utilities) source(none);
+@source "./*.tsx";
+@theme inline {
+  --radius-md: var(--radius-control);
+  --radius-lg: var(--radius-panel);
+  --color-primary: var(--accent);
+  --color-primary-foreground: var(--card);
+  --color-background: var(--card);
+  --color-foreground: var(--ink);
+  --color-muted: var(--paper);
+  --color-muted-foreground: var(--sub);
+  --color-accent: var(--selected);
+  --color-accent-foreground: var(--ink);
+  --color-input: var(--strong-line);
+  --color-ring: var(--accent);
+}

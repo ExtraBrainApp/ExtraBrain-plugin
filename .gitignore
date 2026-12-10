@@ -1,0 +1,14 @@
+node_modules/
+dist/
+.local/
+artifacts/
+*.env
+.DS_Store
+
+.env*
+*.sqlite
+*.sqlite-*
+*.db
+*.db-*
+media/
+demo-occurrence.json

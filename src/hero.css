@@ -1,0 +1,144 @@
+.cosmo-game {
+  --cosmo-tint: color-mix(in srgb, var(--accent) 8%, var(--card));
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  grid-template-rows: 58px;
+  gap: clamp(12px, 2vw, 32px);
+  align-items: center;
+  padding: 10px clamp(12px, 2vw, 24px) 10px 12px;
+  margin-block-end: 12px;
+  min-height: 78px;
+  border-radius: var(--radius-panel);
+  background: linear-gradient(105deg, var(--cosmo-tint), var(--card) 76%);
+}
+body[data-view="history"] .cosmo-game:not([data-guiding="true"]) { display: none; }
+.cosmo-player { display: flex; align-items: center; gap: 12px; }
+.cosmo-player img {
+  width: 50px; height: 54px; object-fit: cover; object-position: center 24%;
+  border-radius: var(--radius-control);
+}
+.cosmo-player strong, .cosmo-player small { display: block; }
+.cosmo-player strong { font: 600 16px/1.3 var(--sans); }
+.cosmo-instruction { color: var(--sub); font: 500 12px/1.5 var(--sans); }
+.cosmo-track {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  align-items: center;
+  position: relative;
+  height: 54px;
+  isolation: isolate;
+}
+.cosmo-track::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: -1;
+  mask-image: radial-gradient(ellipse 55% 95% at center, #000 4%, rgba(0,0,0,.75) 44%, transparent 100%);
+  background: radial-gradient(circle, color-mix(in srgb, var(--accent) 19%, transparent) .8px, transparent 1px) center / 13px 13px;
+}
+.cosmo-wave { position: absolute; inset: 0; width: 100%; height: 100%; z-index: -1; }
+.cosmo-wave path { stroke: var(--accent); fill: none; stroke-width: 1.3; opacity: .26; }
+.cosmo-track {
+  --orb: var(--accent);
+  --elevation: 0px;
+  --delay: 0s;
+}
+.cosmo-track button.cosmo-target {
+  display: grid; place-items: center; width: 100%; min-width: 0; height: 100%;
+  padding: 0; border: 0; background: none; border-radius: var(--radius-control);
+}
+.cosmo-target:nth-of-type(2) { --elevation: -6px; --delay: .18s; }
+.cosmo-target:nth-of-type(3) { --elevation: 4px; --delay: .36s; }
+.cosmo-target:nth-of-type(4) { --elevation: -4px; --delay: .54s; }
+.cosmo-target:nth-of-type(5) { --elevation: 1px; --delay: .72s; }
+.cosmo-dot {
+  position: relative;
+  display: block; width: 12px; height: 12px;
+  background: var(--orb); border-radius: 50%;
+  box-shadow: 0 0 0 5px color-mix(in srgb, var(--orb) 12%, transparent);
+  transform: translateY(var(--elevation));
+}
+.cosmo-target:hover:enabled .cosmo-dot, .cosmo-target:focus-visible .cosmo-dot {
+  box-shadow: 0 0 0 7px color-mix(in srgb, var(--orb) 22%, transparent);
+}
+.cosmo-target[aria-expanded="true"] .cosmo-dot { outline: 2px solid var(--accent); outline-offset: 4px; }
+.cosmo-target[data-collected="true"] .cosmo-dot {
+  display: grid; place-items: center; width: 18px; height: 18px;
+  font: 700 11px/1 var(--sans); color: var(--card); background: var(--accent); box-shadow: none;
+}
+.cosmo-score { min-width: 39px; text-align: end; }
+.cosmo-score output { font: 550 13px/1.4 var(--mono); color: var(--sub); white-space: nowrap; }
+.cosmo-replay { height: 36px; width: 39px; padding: 0; border: 0; color: var(--accent); }
+.cosmo-replay svg { width: 17px; height: 17px; vertical-align: middle; }
+.cosmo-game[data-complete="true"] output {
+  position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%);
+}
+@media (prefers-reduced-motion: no-preference) {
+  .cosmo-target .cosmo-dot { animation: cosmo-bounce .95s ease-in-out var(--delay) 3; }
+  .cosmo-target[data-collected="true"] .cosmo-dot { animation: none; }
+  .cosmo-target[data-collected="true"] .cosmo-dot::after {
+    content: ""; position: absolute; inset: -4px;
+    border: 2px solid var(--accent); border-radius: 50%;
+    animation: cosmo-catch .48s ease-out both;
+  }
+  @keyframes cosmo-bounce {
+    0%, 70%, 100% { transform: translateY(var(--elevation)); }
+    35% { transform: translateY(calc(var(--elevation) - 8px)); }
+  }
+  @keyframes cosmo-catch {
+    from { opacity: 1; transform: scale(.8); }
+    to { opacity: 0; transform: scale(2.1); }
+  }
+}
+@media (max-width: 600px) {
+  .cosmo-game { grid-template-rows: 54px; gap: 7px; min-height: 66px; padding: 6px 10px; }
+  .cosmo-player { gap: 7px; }
+  .cosmo-player img { width: 35px; height: 42px; }
+  .cosmo-player strong { font-size: 13px; }
+  .cosmo-instruction { max-width: 70px; font-size: 10px; }
+  .cosmo-dot { width: 9px; height: 9px; }
+  .cosmo-score { min-width: 31px; }
+  .cosmo-score output { font-size: 11px; }
+  .cosmo-replay { width: 31px; }
+}
+@media (max-width: 350px) {
+  .cosmo-player { gap: 0; }
+  .cosmo-player div { position: absolute; clip-path: inset(50%); }
+}
+@media (forced-colors: active) {
+  .cosmo-dot { background: ButtonText; outline: 1px solid ButtonText; }
+}
+
+.cosmo-track button.cosmo-target { position: static; }
+.cosmo-track:has(.cosmo-target:hover), .cosmo-track:focus-within { z-index: 1; }
+.cosmo-tip {
+  pointer-events: none;
+  --tip-width: min(200px, 100%);
+  position: absolute; z-index: 2; top: calc(100% - 4px);
+  left: clamp(0px, calc(var(--anchor) - var(--tip-width)/2), calc(100% - var(--tip-width)));
+  width: var(--tip-width); padding: 10px 12px;
+  background: var(--card); color: var(--sub); border-radius: var(--radius-control);
+  font: 450 12px/1.45 var(--sans); text-align: left; box-shadow: var(--shadow);
+  visibility: hidden;
+}
+.cosmo-tip strong { display: block; color: var(--ink); font-weight: 650; }
+@media (hover: hover) {
+  .cosmo-target[aria-expanded="false"]:not([data-dismissed]):hover .cosmo-tip { visibility: visible; }
+}
+.cosmo-target:not([data-dismissed]):focus-visible .cosmo-tip { visibility: visible; }
+.cosmo-mission {
+  grid-column: 1/-1; display: grid; grid-template-columns: minmax(0,1fr) auto auto;
+  align-items: center; gap: 10px; padding: 8px 4px; margin-top: -6px;
+}
+.cosmo-mission strong { font: 600 14px/1.4 var(--sans); }
+.cosmo-mission p { margin: 2px 0 0; color: var(--sub); font-size: 13px; }
+.cosmo-start, .cosmo-close { height: var(--control-height); display: inline-grid; place-items: center; line-height: 1; }
+.cosmo-start { padding-block: 0; background: var(--selected); color: var(--accent); }
+.cosmo-close { padding: 0; width: var(--control-height); color: var(--sub); background: transparent; }
+.cosmo-close svg { display: block; }
+@media (max-width: 520px) {
+  .cosmo-mission { grid-template-columns: 1fr auto; }
+  .cosmo-mission > div { grid-column: 1 / -1; }
+  .cosmo-start { justify-self: start; }
+}

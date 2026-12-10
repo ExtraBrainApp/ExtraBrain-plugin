@@ -70,7 +70,7 @@ try {
   let sharedResearchRequest;
   holdNextRequest();
   await page.exposeFunction("forward", async (args) => {
-    if (gate) {
+    if (gate && args.name !== "get_latest_session_recap") {
       const pending = gate;
       gate = null;
       await pending;
